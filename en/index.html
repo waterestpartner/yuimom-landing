@@ -141,6 +141,15 @@ src="https://www.facebook.com/tr?id=986780437608046&ev=PageView&noscript=1"
 </script>
 <!-- End Meta Pixel User Interaction Events -->
 
+<!-- 物業 Google Ads 轉換：點電話 / 點 LINE -->
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href]');if(!a||typeof gtag!=='function')return;
+  var h=a.getAttribute('href')||'';
+  if(h.indexOf('tel:')===0){gtag('event','conversion',{'send_to':'AW-16712454382/xBHTCKTskPgcEO6hj6E-','value':1.0,'currency':'TWD'});}
+  else if(/lin\.ee|line\.me/.test(h)){gtag('event','conversion',{'send_to':'AW-16712454382/XY0WCLGTlfgcEO6hj6E-','value':1.0,'currency':'TWD'});}
+},true);
+</script>
 </head>
 <body>
 
